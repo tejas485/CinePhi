@@ -10,6 +10,9 @@ The project focuses on bringing movie discovery, recommendation workflows, and a
 
 ## ✨ Features
 
+<img width="1010" height="675" alt="Screenshot 2026-12-12 124456" src="https://github.com/user-attachments/assets/1f533b79-3523-48dd-b116-f6083b0ac73d" />
+
+
 ### 🎥 Movie Discovery & Recommendations
 
 - Explore movies through the application's movie-matching workflow.
@@ -17,6 +20,10 @@ The project focuses on bringing movie discovery, recommendation workflows, and a
 - Discover relevant movie suggestions through search and conversational interaction.
 
 ### 💬 AI Chat Interface
+
+<img width="1917" height="587" alt="Screenshot 2026-12-12 124905" src="https://github.com/user-attachments/assets/b4ea2c60-0036-49cd-8c6c-43f1f5eea122" />
+
+<img width="1907" height="605" alt="Screenshot 2026-12-12 124918" src="https://github.com/user-attachments/assets/8bb39d8a-3eae-4126-8031-2c786d1ef261" />
 
 - Interactive chat interface for exploring movie-related queries.
 - Movie suggestions presented alongside conversational responses.
@@ -30,10 +37,24 @@ The project focuses on bringing movie discovery, recommendation workflows, and a
 
 ### 🕘 Search Archive
 
+<img width="368" height="137" alt="Screenshot 2026-12-12 124853" src="https://github.com/user-attachments/assets/9be618ed-fa55-4b43-a75e-ab4202bcc8c1" />
+
+### Auto-delete option
+- Deletes search history after the selected time period
+
+  <img width="382" height="110" alt="Screenshot 2026-12-12 124848" src="https://github.com/user-attachments/assets/4413a3a0-7fe0-4188-b1c0-620a541f79af" />
+
+
+<img width="451" height="403" alt="Screenshot 2026-12-12 124841" src="https://github.com/user-attachments/assets/a5c4326f-427f-404b-8991-f168fdc78d17" />
+
+
 - Maintains a search archive for revisiting previous queries.
 - Helps users continue their movie discovery journey without starting from scratch.
 
 ### 🎨 User Interface
+
+<img width="1010" height="675" alt="Screenshot 2026-12-12 124456" src="https://github.com/user-attachments/assets/e0b1eed8-1d4f-4938-b14b-3c9c14b47b27" />
+
 
 - Flutter-based cross-platform UI architecture.
 - Dedicated screens and reusable widgets.
