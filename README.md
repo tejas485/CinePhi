@@ -2,6 +2,8 @@
 
 \<p align="center">   \<b>Discover movies. Explore recommendations. Find your next favorite.\</b> \</p>
 
+This project is one of the steps in the capstone project of tutedude. More of a minor project, not up to the mark, but also a key one in understanding necessary functions before the real one - A Prototype
+
 CinePhi is a Flutter-based movie discovery and recommendation application designed to make exploring movies more interactive and convenient. It combines a movie-matching experience with a conversational interface, allowing users to explore movie suggestions, maintain favorites, and revisit their search activity through a clean and responsive application UI.
 
 The project focuses on bringing movie discovery, recommendation workflows, and a conversational user experience together in a single application.
